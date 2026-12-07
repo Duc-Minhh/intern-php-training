@@ -1,0 +1,312 @@
+.thong-bao-dau-trang {
+    display: none !important;
+}
+
+.phan-dau-trang {
+    position: relative !important;
+    width: 100% !important;
+    background-color: transparent !important;
+    border: none !important;
+    box-shadow: 0 2px 14px rgba(0, 0, 0, 0.08) !important;
+}
+
+.dau-trang-tren {
+    background-color: #14211b !important;
+    color: #ffffff !important;
+    height: 70px !important;
+    display: flex !important;
+    align-items: center !important;
+    width: 100% !important;
+}
+
+.khoi-tren-header {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 28px !important;
+    height: 100% !important;
+    width: 100% !important;
+}
+
+.logo-thuong-hieu {
+    display: inline-flex !important;
+    align-items: center !important;
+    text-decoration: none !important;
+    flex-shrink: 0 !important;
+    line-height: 1 !important;
+}
+
+.anh-logo-newtech {
+    height: 36px !important;
+    width: auto !important;
+    max-width: 220px !important;
+    object-fit: contain !important;
+    display: block !important;
+}
+
+.khung-tim-kiem {
+    display: flex !important;
+    align-items: stretch !important;
+    flex: 1 !important;
+    max-width: 500px !important;
+    height: 40px !important;
+    background-color: #ffffff !important;
+    border-radius: 6px !important;
+    overflow: hidden !important;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08) !important;
+}
+
+.o-nhap-tim-kiem {
+    flex: 1 !important;
+    min-width: 0 !important;
+    width: auto !important;
+    border: none !important;
+    outline: none !important;
+    padding: 0 16px !important;
+    font-size: 14.5px !important;
+    font-family: inherit !important;
+    color: #111827 !important;
+    background-color: transparent !important;
+    border-radius: 0 !important;
+}
+
+.o-nhap-tim-kiem::placeholder {
+    color: #8b95a5 !important;
+    font-size: 14px !important;
+}
+
+.nut-tim-kiem {
+    background-color: #eef0e9 !important;
+    color: #14211b !important;
+    border: none !important;
+    border-left: 1px solid #e0e3da !important;
+    padding: 0 20px !important;
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    font-family: inherit !important;
+    cursor: pointer !important;
+    white-space: nowrap !important;
+    transition: background-color 0.2s ease, color 0.2s ease !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    height: 100% !important;
+}
+
+.nut-tim-kiem:hover {
+    background-color: #e0e4d7 !important;
+    color: #000000 !important;
+}
+
+.nhom-tai-khoan-header {
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    flex-shrink: 0 !important;
+}
+
+.nut-header-auth {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    height: 36px !important;
+    padding: 0 18px !important;
+    background-color: #ffffff !important;
+    color: #14211b !important;
+    border-radius: 6px !important;
+    font-size: 14.5px !important;
+    font-weight: 700 !important;
+    text-decoration: none !important;
+    transition: all 0.2s ease !important;
+    white-space: nowrap !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06) !important;
+    border: none !important;
+}
+
+.nut-header-auth:hover {
+    background-color: #f3f4f6 !important;
+    color: #000000 !important;
+    transform: translateY(-1px) !important;
+}
+
+.chu-noi-auth {
+    color: #a0aba2 !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    margin: 0 2px !important;
+    user-select: none !important;
+}
+
+.loi-chao-nguoi-dung-dark {
+    color: #e5e7eb !important;
+    font-size: 14.5px !important;
+    font-weight: 600 !important;
+    margin-right: 6px !important;
+}
+
+.nut-header-dang-xuat {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    height: 34px !important;
+    padding: 0 14px !important;
+    background-color: #ffffff !important;
+    color: #ef4444 !important;
+    border-radius: 6px !important;
+    font-size: 13.5px !important;
+    font-weight: 700 !important;
+    text-decoration: none !important;
+    transition: all 0.2s ease !important;
+    border: none !important;
+}
+
+.nut-header-dang-xuat:hover {
+    background-color: #fef2f2 !important;
+    color: #dc2626 !important;
+}
+
+.thanh-dieu-huong-duoi {
+    background-color: #ffffff !important;
+    border-bottom: 1px solid #ebece9 !important;
+    height: 52px !important;
+    display: flex !important;
+    align-items: center !important;
+    width: 100% !important;
+}
+
+.khoi-duoi-header {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    height: 100% !important;
+    width: 100% !important;
+}
+
+.menu-chinh-wrapper {
+    display: flex !important;
+    align-items: center !important;
+    height: 100% !important;
+}
+
+.menu-dieu-huong {
+    display: flex !important;
+    align-items: center !important;
+    gap: 36px !important;
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    height: 100% !important;
+}
+
+.lien-ket-menu {
+    display: inline-flex !important;
+    align-items: center !important;
+    height: 52px !important;
+    font-size: 15px !important;
+    font-weight: 600 !important;
+    color: #15211d !important;
+    text-decoration: none !important;
+    position: relative !important;
+    transition: color 0.2s ease !important;
+    white-space: nowrap !important;
+}
+
+.lien-ket-menu:hover {
+    color: #59732f !important;
+}
+
+.lien-ket-menu.active {
+    color: #59732f !important;
+}
+
+.lien-ket-menu.active::after {
+    content: '' !important;
+    position: absolute !important;
+    bottom: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 3px !important;
+    background-color: #59732f !important;
+    border-radius: 2px 2px 0 0 !important;
+}
+
+.nut-gio-hang {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    height: 36px !important;
+    padding: 0 18px !important;
+    background-color: #ffffff !important;
+    color: #15211d !important;
+    border: 1px solid #d1d5db !important;
+    border-radius: 6px !important;
+    font-size: 14.5px !important;
+    font-weight: 600 !important;
+    text-decoration: none !important;
+    transition: all 0.2s ease !important;
+    white-space: nowrap !important;
+    cursor: pointer !important;
+    flex-shrink: 0 !important;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02) !important;
+}
+
+.nut-gio-hang:hover {
+    background-color: #f9fafb !important;
+    border-color: #9ca3af !important;
+    color: #000000 !important;
+    transform: translateY(-1px) !important;
+}
+
+.nut-gio-hang span {
+    color: inherit !important;
+    font-size: 14.5px !important;
+    font-weight: 600 !important;
+    line-height: 1 !important;
+    white-space: nowrap !important;
+}
+
+@media (max-width: 900px) {
+    .menu-dieu-huong {
+        gap: 22px !important;
+    }
+    .khung-tim-kiem {
+        max-width: 340px !important;
+    }
+    .lien-ket-menu {
+        font-size: 15px !important;
+    }
+}
+
+@media (max-width: 720px) {
+    .dau-trang-tren {
+        height: auto !important;
+        padding: 10px 0 !important;
+    }
+    .khoi-tren-header {
+        flex-wrap: wrap !important;
+        gap: 12px !important;
+    }
+    .khung-tim-kiem {
+        order: 3 !important;
+        max-width: 100% !important;
+        width: 100% !important;
+        height: 38px !important;
+    }
+    .anh-logo-newtech {
+        height: 26px !important;
+    }
+    .menu-chinh-wrapper {
+        overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch !important;
+    }
+    .menu-dieu-huong {
+        gap: 18px !important;
+    }
+    .lien-ket-menu {
+        font-size: 14.5px !important;
+        height: 46px !important;
+    }
+    .thanh-dieu-huong-duoi {
+        height: 46px !important;
+    }
+}

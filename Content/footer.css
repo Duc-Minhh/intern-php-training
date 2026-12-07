@@ -1,0 +1,198 @@
+﻿.phan-chan-trang {
+    background-color: #0c1610;
+    color: #9ca3af;
+    padding: 60px 0 28px;
+    margin-top: auto;
+    width: 100%;
+}
+
+.luoi-chan-trang {
+    display: grid;
+    grid-template-columns: 1.45fr 1fr 1.15fr 1fr;
+    column-gap: 48px;
+    row-gap: 36px;
+    align-items: flex-start;
+}
+
+.cot-chan-trang {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-chan-trang {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    margin-bottom: 18px;
+    width: fit-content;
+}
+
+.anh-logo-chan-trang {
+    height: 32px;
+    width: auto;
+    max-width: 200px;
+    object-fit: contain;
+    display: block;
+}
+
+.bieu-tuong-logo {
+    background-color: #d4f85b;
+    color: #0c1610;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 16px;
+    flex-shrink: 0;
+}
+
+.logo-chan-trang strong {
+    font-size: 21px;
+    font-weight: 800;
+    color: #ffffff;
+    letter-spacing: -0.5px;
+}
+
+.cot-chan-trang p {
+    font-size: 14px;
+    color: #9ca3af;
+    line-height: 1.6;
+    margin: 0 0 16px 0;
+    max-width: 330px;
+}
+
+.cot-chan-trang b {
+    color: #bdf24c;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    line-height: 1.4;
+    display: block;
+}
+
+.cot-chan-trang h4 {
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+    margin: 0 0 18px 0;
+    letter-spacing: -0.2px;
+}
+
+.cot-chan-trang ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.cot-chan-trang ul a {
+    color: #9ca3af;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s ease;
+    display: inline-block;
+}
+
+.cot-chan-trang ul a:hover {
+    color: #ffffff;
+}
+
+address.cot-chan-trang {
+    font-style: normal;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+address.cot-chan-trang p {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin: 0;
+}
+
+address.cot-chan-trang small {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    color: #6b7280;
+    text-transform: uppercase;
+}
+
+address.cot-chan-trang a,
+address.cot-chan-trang span {
+    color: #cbd5e1;
+    font-size: 14px;
+    text-decoration: none;
+    font-style: normal;
+    line-height: 1.4;
+    transition: color 0.2s ease;
+}
+
+address.cot-chan-trang a:hover {
+    color: #ffffff;
+}
+
+address.cot-chan-trang .hotline-lien-he {
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.phan-chan-trang hr {
+    border: 0;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.08);
+    margin: 36px 0 24px;
+}
+
+.day-chan-trang {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    font-size: 13px;
+    color: #6b7280;
+}
+
+.day-chan-trang small,
+.day-chan-trang p {
+    margin: 0;
+    color: #6b7280;
+    font-size: 13px;
+}
+
+@media (max-width: 1024px) {
+    .luoi-chan-trang {
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 36px;
+        row-gap: 36px;
+    }
+    .cot-chan-trang p {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 640px) {
+    .phan-chan-trang {
+        padding: 44px 0 24px;
+    }
+    .luoi-chan-trang {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    .day-chan-trang {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}

@@ -1,0 +1,76 @@
+﻿.khung-trang-noi-dung {
+    padding: 64px 0 96px;
+    background-color: #ffffff;
+    min-height: calc(100vh - 420px);
+}
+
+.hop-noi-dung-chinh {
+    max-width: 860px;
+    margin: 0;
+    padding: 0;
+}
+
+.tieu-de-trang-chinh {
+    font-size: 34px;
+    font-weight: 800;
+    color: #111827;
+    margin: 0 0 24px 0;
+    line-height: 1.25;
+    letter-spacing: -0.5px;
+}
+
+.tieu-de-muc-noidung {
+    font-size: 20px;
+    font-weight: 700;
+    color: #111827;
+    margin: 32px 0 14px 0;
+    line-height: 1.4;
+}
+
+.doan-van-noidung {
+    font-size: 16px;
+    line-height: 1.75;
+    color: #4b5563;
+    margin: 0 0 18px 0;
+}
+
+.doan-van-noidung:last-of-type {
+    margin-bottom: 0;
+}
+
+.duong-phan-cach-noidung {
+    border: none;
+    border-top: 1px solid #e5e7eb;
+    margin: 36px 0 24px 0;
+}
+
+.ghi-chu-hotro {
+    font-size: 16px;
+    color: #4b5563;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.ghi-chu-hotro strong {
+    color: #111827;
+    font-weight: 700;
+}
+
+@media (max-width: 768px) {
+    .khung-trang-noi-dung {
+        padding: 36px 0 60px;
+    }
+    .tieu-de-trang-chinh {
+        font-size: 28px;
+        margin-bottom: 18px;
+    }
+    .tieu-de-muc-noidung {
+        font-size: 18px;
+        margin-top: 24px;
+        margin-bottom: 10px;
+    }
+    .doan-van-noidung {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+}

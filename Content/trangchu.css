@@ -1,0 +1,201 @@
+﻿.phan-banner-chinh {
+    padding-top: 32px;
+    margin-bottom: 50px;
+}
+
+.luoi-banner-chinh {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 20px;
+}
+
+.the-banner-trai {
+    background-color: var(--color-hero-green);
+    border-radius: var(--radius-xl);
+    padding: 56px 48px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.nhan-huy-hieu {
+    display: inline-block;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    padding: 5px 12px;
+    border-radius: var(--radius-pill);
+    background-color: rgba(18, 30, 23, 0.08);
+    color: var(--color-dark);
+    margin-bottom: 22px;
+    align-self: flex-start;
+}
+
+.tieu-de-banner {
+    font-size: 46px;
+    line-height: 1.12;
+    font-weight: 800;
+    color: var(--color-dark);
+    letter-spacing: -1.2px;
+    margin-bottom: 18px;
+}
+
+.phu-de-banner {
+    font-size: 15.5px;
+    line-height: 1.6;
+    color: #4b5563;
+    max-width: 440px;
+    margin-bottom: 34px;
+}
+
+.nhom-nut-banner {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.lien-ket-phu-banner {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--color-dark);
+    opacity: 0.85;
+}
+
+.lien-ket-phu-banner:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+
+.the-banner-phai {
+    background-color: transparent;
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    position: relative;
+    height: 100%;
+    min-height: 380px;
+    display: flex;
+}
+
+.the-banner-phai img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    border-radius: var(--radius-xl);
+}
+
+.banner-thu-cu-doi-moi {
+    background-color: var(--color-dark);
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    margin-bottom: 50px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    color: #ffffff;
+    position: relative;
+}
+
+.khung-anh-thu-cu {
+    height: 100%;
+    min-height: 300px;
+    overflow: hidden;
+}
+
+.khung-anh-thu-cu img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.noi-dung-thu-cu {
+    padding: 56px 48px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.huy-hieu-thu-cu {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: var(--color-lime);
+    margin-bottom: 12px;
+}
+
+.tieu-de-thu-cu {
+    font-size: 34px;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.8px;
+    margin-bottom: 14px;
+}
+
+.mo-ta-thu-cu {
+    font-size: 14.5px;
+    line-height: 1.6;
+    color: #9ca3af;
+    max-width: 420px;
+    margin-bottom: 28px;
+}
+
+.phan-noi-bat {
+    margin-bottom: 50px;
+}
+
+.luoi-cam-ket {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin: 50px 0 60px;
+}
+
+.the-cam-ket {
+    background-color: #e9ebe4;
+    border-radius: 20px;
+    padding: 28px 26px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    transition: var(--transition);
+}
+
+.the-cam-ket:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(18, 30, 23, 0.05);
+}
+
+.so-cam-ket {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background-color: var(--color-lime);
+    color: var(--color-dark);
+    font-size: 12.5px;
+    font-weight: 800;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 22px;
+}
+
+.tieu-de-cam-ket {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--color-dark);
+    margin-bottom: 6px;
+    letter-spacing: -0.2px;
+}
+
+.mo-ta-cam-ket {
+    font-size: 13.5px;
+    color: #6b7280;
+    line-height: 1.45;
+    margin: 0;
+}

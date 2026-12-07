@@ -1,0 +1,41 @@
+﻿@media (max-width: 1024px) {
+    .luoi-san-pham {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .luoi-banner-chinh {
+        grid-template-columns: 1fr;
+    }
+    .the-banner-trai {
+        padding: 40px 32px;
+    }
+    .banner-thu-cu-doi-moi {
+        grid-template-columns: 1fr;
+    }
+    .khung-anh-thu-cu {
+        min-height: 220px;
+    }
+    .luoi-cam-ket {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .the-chi-tiet-san-pham {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .luoi-san-pham {
+        grid-template-columns: 1fr;
+    }
+    .luoi-cam-ket {
+        grid-template-columns: 1fr;
+    }
+    .khung-tim-kiem {
+        display: none;
+    }
+    .dieu-huong-trai {
+        gap: 20px;
+    }
+    .tieu-de-banner {
+        font-size: 32px;
+    }
+}
